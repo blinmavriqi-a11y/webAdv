@@ -7,198 +7,296 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #111;
-    color: white;
-    text-align: center;
+    background-color: #fffaf3;
+    color: #333;
 }
-
-/* HEADER */
 
 header {
-    background-color: #080808;
-    padding: 25px;
+    background-color: #222;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-header h1 {
-    margin-bottom: 20px;
-}
-
-header span,
-footer span {
-    color: orange;
+header h2 {
+    color: #ff9800;
+    font-size: 28px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
+    margin-left: 25px;
+    font-size: 17px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: orange;
+    color: #ff9800;
 }
-
 
 .hero {
+    min-height: 450px;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
     display: flex;
-    justify-content: space-around;
+    flex-direction: column;
+    justify-content: center;
     align-items: center;
-    padding: 70px 8%;
-    gap: 30px;
+
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
 }
 
-.hero div {
-    max-width: 400px;
-}
-
-.hero h2 {
-    color: orange;
-    font-size: 38px;
-    margin: 20px 0;
+.hero h1 {
+    font-size: 45px;
+    color: #ff9800;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    color: #ccc;
-    margin-bottom: 25px;
+    font-size: 21px;
+    margin-bottom: 30px;
 }
 
-.hero img {
-    width: 45%;
-    border-radius: 15px;
-}
-
-
-.button {
+.btn {
     display: inline-block;
-    background-color: orange;
+    background-color: #ff9800;
     color: white;
-    padding: 12px 25px;
+    padding: 14px 30px;
+    margin: 8px;
     text-decoration: none;
-    border-radius: 5px;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
 }
 
-.button:hover {
-    background-color: #e65c00;
+.btn:hover {
+    background-color: #e65100;
+    transform: translateY(-4px);
 }
 
-section {
-    padding: 60px 20px;
+.content {
+    padding: 60px 30px;
+    text-align: center;
 }
 
-section h2 {
-    color: orange;
-    margin-bottom: 25px;
+.content h1 {
+    font-size: 35px;
+    color: #e65100;
+    margin-bottom: 15px;
 }
 
-.about {
-    background-color: #222;
-}
-
-.about p {
-    color: #ccc;
-    max-width: 600px;
-    margin: auto;
-    line-height: 1.8;
+.content > p {
+    font-size: 18px;
+    margin-bottom: 35px;
 }
 
 .menu-container {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
 }
 
 .food {
-    background-color: #222;
-    width: 250px;
+    background-color: white;
     padding: 15px;
-    border-radius: 10px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.food:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
 }
 
 .food img {
     width: 100%;
-    height: 160px;
+    height: 200px;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 12px;
 }
 
-.food h3 {
-    color: orange;
-    margin: 12px;
+.food h2 {
+    color: #e65100;
+    margin: 15px 0;
+    font-size: 21px;
 }
 
 .food p {
-    color: #ccc;
+    color: #555;
+    margin-bottom: 15px;
+    line-height: 1.5;
 }
 
-.food h4 {
-    color: orange;
-    margin-top: 12px;
+.food h3 {
+    color: #ff9800;
+    font-size: 22px;
+    margin-bottom: 10px;
 }
 
-.offer {
-    background-color: #ff6b2c;
+.about {
+    background-color: #fff3e0;
+    border-top: 5px solid #ff9800;
+    padding: 60px 20px;
 }
 
-.offer h2 {
-    color: white;
+.about h1 {
+    color: #e65100;
+    font-size: 36px;
+    margin-bottom: 25px;
 }
 
-.offer img {
-    width: 350px;
-    max-width: 90%;
-    border-radius: 12px;
-    margin-bottom: 20px;
+.about p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 15px auto;
 }
 
-.offer h3 {
-    margin: 15px;
+.contact {
+    background-color: #fff3e0;
+    padding: 60px 30px;
+    text-align: center;
 }
 
-.contact img {
-    width: 350px;
-    max-width: 90%;
-    border-radius: 12px;
-    margin-bottom: 20px;
+.contact h1 {
+    color: #e65100;
+    font-size: 36px;
+    margin-bottom: 15px;
 }
 
-.contact h3 {
-    color: orange;
-    margin-top: 20px;
+.contact > p {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 35px;
 }
 
-.contact p {
-    color: #ccc;
-    margin-top: 8px;
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 35px;
+    max-width: 1000px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info h2 {
+    color: #e65100;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    font-size: 16px;
+    margin: 20px 0;
+    color: #444;
+    line-height: 1.6;
+}
+
+.contact-info a {
+    color: #e65100;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    color: #ff9800;
 }
 
 footer {
-    background-color: #080808;
-    padding: 30px;
-    color: #aaa;
-    line-height: 2;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 15px;
 }
 
-@media (max-width: 700px) {
+@media (max-width: 768px) {
 
-    .hero {
+    header {
         flex-direction: column;
-    }
-
-    .hero img {
-        width: 90%;
-    }
-
-    .hero h2 {
-        font-size: 28px;
+        gap: 20px;
+        padding: 20px;
     }
 
     nav a {
-        margin: 7px;
+        margin: 8px;
+        font-size: 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 17px;
     }
 
     .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content h1 {
+        font-size: 29px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .about p {
+        font-size: 16px;
+    }
+
+    .contact {
+        padding: 40px 15px;
+    }
+
+    .contact h1 {
+        font-size: 29px;
+    }
+
+    .contact-container {
         flex-direction: column;
-        align-items: center;
+    }
+
+    .contact-info {
+        width: 100%;
     }
 }
